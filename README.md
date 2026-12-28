@@ -1,55 +1,38 @@
 <p align="center">
-  <img src="./coding-girl1.svg" alt="Sruthi Raghavan — machine learning, computer vision, vision-language systems, UI and 3D design" width="760"/>
+  <img src="./desk.webp" alt="Sruthi Raghavan's desk. Her projects are pinned to a white brick wall, a protein turns slowly on the screen, and steam rises from a purple coffee mug. The poster says: I turn messy documents and data into clean, checked data people can use." width="100%"/>
 </p>
 
-<p align="center">
-  M.S. Computer Engineering · NYU · December 2026<br>
-  Open to ML/AI engineering roles
-</p>
+Hi, I'm Sruthi. I just finished my M.S. in Computer Engineering at NYU, and I'm looking for AI, machine learning and data roles.
 
-```text
-$ whoami
-ML engineer building vision-language pipelines and making training cheaper to run.
-I care as much about how a system feels to use as how it performs.
-```
+I like the part after the model runs: finding out which results people can trust.
 
-### Selected work
+[Portfolio](https://sruthi-2002.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/sruthi-raghavan-340642221/) · [Medium](https://sruthiraghavan2002.medium.com/) · [Email](mailto:sruthiraghavan2002@gmail.com)
 
-**Vision-language OCR at archive scale** · Redlining Lab, NYU  
-Qwen2.5-VL pipeline that transcribed 73,441 historical mortgage records (~150,000 pages, 1935–1975) for housing-discrimination research. 6 concurrent GPU jobs on SLURM; all 30 batches in ~2 weeks.
+## On my screen right now
 
-**LLM fine-tuning efficiency benchmark**  
-LoRA, QLoRA, GoRA, and gradient checkpointing on Qwen2.5-1.5B-Instruct / GSM8K. GoRA gave ~15% more throughput at comparable accuracy; Nsight profiling traced it to compute utilization rising from 4.2% to 70.3%.
+<a href="https://sruthi-2002.github.io/residue-check/"><img src="https://raw.githubusercontent.com/Sruthi-2002/residue-check/main/assets/demo.gif" alt="A short tour of Residue Check: the protein turns, then the BRCA1 chart, the main finding, and a search for one record" width="100%"/></a>
 
-**UNESCO Data Governance self-assessment** · The GovLab · [live](https://datagov.opendatapolicylab.org/)  
-Offline-capable PWA — 56 questions across 4 dimensions, adopted for course use.
+**Residue Check** reads public records about changes in the BRCA1 gene and checks each one before it is placed on the protein. It read 6,506 records. The surprise: **1,053 records with no classification still hold a lab experiment result**, and a simple filter would have thrown them away.
 
-**Computer vision**  
-Drone-assisted crack detection with YOLOv8 on a hand-annotated dataset (MultiD). Car-defect detection benchmarking YOLO against Faster R-CNN (HCL).
+[Open the live page](https://sruthi-2002.github.io/residue-check/) · [See the code](https://github.com/Sruthi-2002/residue-check)
 
-**SruthiOS** · [open](https://sruthi-2002.github.io/Portfolio/)  
-My portfolio — a working Windows desktop in the browser.
+## What's on my wall
 
-### Writing & recognition
+| Look for | What it is |
+|---|---|
+| **The old pages** | About 150,000 scanned mortgage pages from 1935 to 1975. At NYU's Faber Lab I turned them into **73,441 records** for housing-discrimination research, using a vision-language model (Qwen2.5-VL) and 6 GPU jobs at a time. |
+| **The crack** | A YOLOv8 system that finds cracks in drone photos, so people don't have to climb up and look. Built with a team at MultiD. |
+| **The pink bar** | A team project on cheaper LLM fine-tuning. GoRA ran about **16% faster** than LoRA at comparable accuracy. |
+| **The checklist** | A 56-question data governance tool I built at The GovLab. It's [live](https://datagov.opendatapolicylab.org/) and praised directly by UNESCO. |
+| **The blue window** | [SruthiOS](https://sruthi-2002.github.io/Portfolio/), my portfolio. It's a working desktop inside your browser. |
+| **The tidy tiles** | What I want every messy pile to become. The pink one still needs a person to check it. |
 
-- Co-author, [*Identifying A Global Demand: Inside the Applications to our Indigenous Languages Incubator*](https://newcommons.ai/blog/identifying-a-global-demand-inside-the-applications-to-our-indigenous-languages-incubator) — Open Data Policy Lab, The GovLab (2026)
-- 3rd of 50+ teams, Anti-Slopathon — SiteIQ, a real-estate intelligence agent
+Not on the wall yet: **3rd place out of 50+ teams** at Anti-Slopathon with SiteIQ, a real-estate AI agent, and [an article I co-wrote](https://newcommons.ai/blog/identifying-a-global-demand-inside-the-applications-to-our-indigenous-languages-incubator) for the Open Data Policy Lab.
 
-### Toolkit
+## In my pencil cup
 
-**ML** · PyTorch · Hugging Face PEFT · LoRA/QLoRA · vision-language models · YOLOv8 · Faster R-CNN · OpenCV · Tesseract  
-**Systems** · HPC/SLURM · distributed training (DDP/FSDP) · Nsight · Docker · Linux · PySpark · RISC-V simulator  
-**Build & design** · Python · C++ · JavaScript · Flask · PWAs · UI design · 3D/CAD (NYU Hyperloop)
+**Languages:** Python, SQL, R, C++, JavaScript, TypeScript, Bash<br>
+**AI and ML:** PyTorch, Hugging Face, LoRA and QLoRA, vision-language models, YOLO, OpenCV<br>
+**Data and systems:** Pandas, PySpark, PostgreSQL, Linux, SLURM, Docker, Git
 
-### Now exploring
-
-Agents · efficient inference · where 3D, UI, and ML meet
-
-<p align="center">
-  <a href="https://sruthi-2002.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0078D4?style=flat-square&logo=windows&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/sruthi-raghavan-340642221/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://sruthiraghavan2002.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white"/></a>
-  <a href="mailto:sruthiraghavan2002@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-</p>
-
-<p align="center"><sub>Runs on coffee.</sub></p>
+<sub>The mug is coffee. It's always coffee.</sub>
