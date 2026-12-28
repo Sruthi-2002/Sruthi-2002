@@ -8,15 +8,7 @@ I like the part after the model runs: finding out which results people can trust
 
 [Portfolio](https://sruthi-2002.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/sruthi-raghavan-340642221/) · [Medium](https://sruthiraghavan2002.medium.com/) · [Email](mailto:sruthiraghavan2002@gmail.com)
 
-## On my screen right now
-
-<a href="https://sruthi-2002.github.io/residue-check/"><img src="https://raw.githubusercontent.com/Sruthi-2002/residue-check/main/assets/demo.gif" alt="A short tour of Residue Check: the protein turns, then the BRCA1 chart, the main finding, and a search for one record" width="100%"/></a>
-
-**Residue Check** reads public records about changes in the BRCA1 gene and checks each one before it is placed on the protein. It read 6,506 records. The surprise: **1,053 records with no classification still hold a lab experiment result**, and a simple filter would have thrown them away.
-
-[Open the live page](https://sruthi-2002.github.io/residue-check/) · [See the code](https://github.com/Sruthi-2002/residue-check)
-
-## What's on my wall
+## What's on my desk and wall
 
 | Look for | What it is |
 |---|---|
@@ -24,6 +16,7 @@ I like the part after the model runs: finding out which results people can trust
 | **The crack** | A YOLOv8 system that finds cracks in drone photos, so people don't have to climb up and look. Built with a team at MultiD. |
 | **The pink bar** | A team project on cheaper LLM fine-tuning. GoRA ran about **16% faster** than LoRA at comparable accuracy. |
 | **The checklist** | A 56-question data governance tool I built at The GovLab. It's [live](https://datagov.opendatapolicylab.org/) and praised directly by UNESCO. |
+| **The protein on the screen** | [Residue Check](https://github.com/Sruthi-2002/residue-check), a Python tool that checks public BRCA1 gene records before they are placed on the protein. [See it live](https://sruthi-2002.github.io/residue-check/). |
 | **The blue window** | [SruthiOS](https://sruthi-2002.github.io/Portfolio/), my portfolio. It's a working desktop inside your browser. |
 | **The tidy tiles** | What I want every messy pile to become. The pink one still needs a person to check it. |
 
